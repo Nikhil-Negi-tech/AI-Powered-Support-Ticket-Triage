@@ -1,0 +1,11 @@
+Just a quick update from my side.
+
+First, the Capacity Management Dashboard now shows the resolution duration, and it’s connected with the Service Request Portal. Next, I’ll be adding a monthly bar chart to show the number of requests.
+
+Second, I’m working on a separate workflow for the Data Engineering team in the Service Request Portal. Their requirements are different from the existing ADO workflow, so I’m taking extra care with the backend implementation.
+
+Third, I’ve prepared and shared the upgrade plan for the servers running Windows Server 2016. I’ve also emailed the Infosec team to initiate the process.
+
+Lastly, I’ve been improving the dataset for the AI Resource Manager so we can train the Prophet model with more varied and accurate data.
+
+That’s all from my side. Thanks.
